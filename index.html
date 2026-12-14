@@ -47,6 +47,7 @@
   .card:hover, .card:focus-visible { transform: translateY(-4px); background: rgba(255,255,255,.11); border-color: var(--accent); outline: none; }
   .card:focus-visible { box-shadow: 0 0 0 3px var(--accent); }
   .icon { font-size: 2.6rem; line-height: 1; }
+  .icon-svg { width: 2.6rem; height: 2.6rem; display: block; }
   .card h2 { font-size: 1.45rem; }
   .card p { color: var(--muted); flex: 1; }
   .host { font-size: .9rem; font-weight: 600; color: var(--accent); }
@@ -62,21 +63,21 @@
 
   <main>
     <a class="card" style="--accent:#5eead4" href="https://games.ssikorski.com">
-      <div class="icon" aria-hidden="true">🎮</div>
+      <div class="icon"><svg class="icon-svg" viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-width="4" aria-hidden="true"><path d="M24 8v48M40 8v48M8 24h48M8 40h48" stroke="#b9b3dc"/><path d="M11 11l10 10M21 11L11 21" stroke="#ff6b9d"/><circle cx="32" cy="32" r="6" stroke="#5eead4"/><path d="M43 43l10 10M53 43L43 53" stroke="#ff6b9d"/></svg></div>
       <h2>Games</h2>
-      <p>The main game collection. Start here to play.</p>
+      <p>Simple and quick 1 v 1 games.</p>
       <span class="host">games.ssikorski.com</span>
     </a>
 
     <a class="card" style="--accent:#ffd166" href="https://categories.ssikorski.com">
-      <div class="icon" aria-hidden="true">🧩</div>
-      <h2>Categories</h2>
-      <p>Sort, match, and think your way through the categories.</p>
+      <div class="icon" aria-hidden="true">🎄</div>
+      <h2>Christmas Categories</h2>
+      <p>A holiday categories game.</p>
       <span class="host">categories.ssikorski.com</span>
     </a>
 
     <a class="card" style="--accent:#ff6b9d" href="https://friendlyfeud.ssikorski.com">
-      <div class="icon" aria-hidden="true">📊</div>
+      <div class="icon"><img class="icon-svg" src="friendlyfeud-icon.svg" alt=""></div>
       <h2>Friendly Feud</h2>
       <p>Survey says! Play a friendly family-style feud.</p>
       <span class="host">friendlyfeud.ssikorski.com</span>
