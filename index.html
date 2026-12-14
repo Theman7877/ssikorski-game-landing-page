@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S. Sikorski Games</title>
+<meta name="description" content="One place to find all of my games: Games, Categories, and Friendly Feud.">
+<meta name="theme-color" content="#14102b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%AE%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #14102b;
+    --bg2: #1f1847;
+    --card: rgba(255,255,255,.07);
+    --border: rgba(255,255,255,.14);
+    --text: #f4f2ff;
+    --muted: #b9b3dc;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--text);
+    background: radial-gradient(1200px 600px at 20% -10%, #3b2a8f55, transparent),
+                radial-gradient(900px 500px at 100% 0%, #d9467955, transparent),
+                linear-gradient(180deg, var(--bg), var(--bg2));
+    background-attachment: fixed;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 4rem 1.25rem 2rem;
+  }
+  header { text-align: center; max-width: 40rem; margin-bottom: 3rem; }
+  h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); letter-spacing: -.02em; line-height: 1.1; }
+  h1 span { background: linear-gradient(90deg, #ffd166, #ff6b9d); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  header p { margin-top: 1rem; color: var(--muted); font-size: 1.1rem; }
+  main {
+    width: 100%; max-width: 64rem;
+    display: grid; gap: 1.25rem;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  }
+  .card {
+    display: flex; flex-direction: column; gap: .6rem;
+    padding: 1.75rem; border-radius: 1.25rem;
+    background: var(--card); border: 1px solid var(--border);
+    color: inherit; text-decoration: none;
+    transition: transform .15s ease, border-color .15s ease, background .15s ease;
+  }
+  .card:hover, .card:focus-visible { transform: translateY(-4px); background: rgba(255,255,255,.11); border-color: var(--accent); outline: none; }
+  .card:focus-visible { box-shadow: 0 0 0 3px var(--accent); }
+  .icon { font-size: 2.6rem; line-height: 1; }
+  .card h2 { font-size: 1.45rem; }
+  .card p { color: var(--muted); flex: 1; }
+  .host { font-size: .9rem; font-weight: 600; color: var(--accent); }
+  .host::after { content: " \2192"; }
+  footer { margin-top: 4rem; color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to <span>my game sites</span></h1>
+    <p>Pick a game below and jump right in.</p>
+  </header>
+
+  <main>
+    <a class="card" style="--accent:#5eead4" href="https://games.ssikorski.com">
+      <div class="icon" aria-hidden="true">🎮</div>
+      <h2>Games</h2>
+      <p>The main game collection. Start here to play.</p>
+      <span class="host">games.ssikorski.com</span>
+    </a>
+
+    <a class="card" style="--accent:#ffd166" href="https://categories.ssikorski.com">
+      <div class="icon" aria-hidden="true">🧩</div>
+      <h2>Categories</h2>
+      <p>Sort, match, and think your way through the categories.</p>
+      <span class="host">categories.ssikorski.com</span>
+    </a>
+
+    <a class="card" style="--accent:#ff6b9d" href="https://friendlyfeud.ssikorski.com">
+      <div class="icon" aria-hidden="true">📊</div>
+      <h2>Friendly Feud</h2>
+      <p>Survey says! Play a friendly family-style feud.</p>
+      <span class="host">friendlyfeud.ssikorski.com</span>
+    </a>
+  </main>
+
+  <footer>&copy; <span id="y">2026</span> S. Sikorski</footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
